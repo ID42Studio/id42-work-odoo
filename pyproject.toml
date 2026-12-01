@@ -25,7 +25,7 @@ classifiers = [
     "Topic :: Software Development :: Libraries",
     "Typing :: Typed",
 ]
-dependencies = ["id42-work>=0.1.0rc2"]
+dependencies = ["id42-work>=0.1.0,<0.2"]
 
 [project.urls]
 Homepage = "https://github.com/ID42Studio/id42-work-odoo"
@@ -44,7 +44,7 @@ dev = [
 ]
 
 [tool.uv.sources]
-id42-work = { git = "https://github.com/ID42Studio/id42-work" }
+id42-work = { git = "https://github.com/ID42Studio/id42-work", tag = "v0.1.0" }
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/id42_work_odoo"]

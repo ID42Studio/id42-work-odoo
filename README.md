@@ -70,11 +70,14 @@ The design, the crash windows, and the commands that are refused are in
 
 ## Install
 
+Neither package is on PyPI yet. Install both from their `v0.1.0` git tags:
+
 ```bash
-uv add id42-work-odoo
+pip install "id42-work @ git+https://github.com/ID42Studio/id42-work@v0.1.0" \
+  "id42-work-odoo @ git+https://github.com/ID42Studio/id42-work-odoo@v0.1.0"
 ```
 
-The package depends on `id42-work`. It is not a substitute for that SDK: define
+The package depends on `id42-work` `>=0.1.0,<0.2`. It is not a substitute for that SDK: define
 a `Work`, grant capabilities in a `Policy`, and register `OdooProvider` on the
 `CapabilityRegistry`.
 
