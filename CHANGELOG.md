@@ -6,6 +6,13 @@ During `0.x`, minor versions may change the public API.
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-01
+
+### Changed
+
+- Depend on ID42 Work `0.1.0` through its git tag `v0.1.0` (`>=0.1.0,<0.2`),
+  instead of an untagged pre-release commit.
+
 ### Added
 
 - v0 connector for Odoo 16, 17 and 18 (Community and Enterprise) over JSON-RPC,
